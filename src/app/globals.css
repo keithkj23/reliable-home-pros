@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --blue: #1E3A5F;
+  --blue-light: #2A4F7A;
+  --orange: #E67E22;
+  --orange-light: #F0923E;
+  --charcoal: #2C2C2C;
+  --light-gray: #F5F5F5;
+  --medium-gray: #6B7280;
+  --border: #E5E7EB;
+  --white: #FFFFFF;
+}
+
+@theme inline {
+  --color-blue: var(--blue);
+  --color-blue-light: var(--blue-light);
+  --color-orange: var(--orange);
+  --color-orange-light: var(--orange-light);
+  --color-charcoal: var(--charcoal);
+  --color-light-gray: var(--light-gray);
+  --color-medium-gray: var(--medium-gray);
+  --color-border: var(--border);
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--white);
+  color: var(--charcoal);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Montserrat', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.7s ease-out forwards;
+}
+
+.animate-fade-up-delay-1 {
+  animation: fadeUp 0.7s ease-out 0.15s forwards;
+  opacity: 0;
+}
+
+.animate-fade-up-delay-2 {
+  animation: fadeUp 0.7s ease-out 0.3s forwards;
+  opacity: 0;
+}
+
+.animate-fade-up-delay-3 {
+  animation: fadeUp 0.7s ease-out 0.45s forwards;
+  opacity: 0;
+}
+
+.orange-underline {
+  position: relative;
+  display: inline-block;
+}
+.orange-underline::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: var(--orange);
+}
