@@ -1,5 +1,10 @@
 import Link from "next/link";
 
+export const metadata = {
+  title: "Reliable Home Pros | Chicago Plumbing, Electrical & HVAC Services",
+  description: "Trusted home service experts in the Chicago suburbs. Licensed & insured plumbing, electrical, and HVAC. Same-day service available. Call (630) 555-0187.",
+};
+
 const stats = [
   { value: "20+", label: "Years of Experience" },
   { value: "500+", label: "5-Star Reviews" },
